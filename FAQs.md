@@ -1,0 +1,14 @@
+### [What is this project?](#what-is-this-project)
+A FOSS project to crowdsource FOSS metadata so that ultimately FOSS can be consumed with confidence and ease to ultimately help make FOSS projects more successful. 
+
+### [What is the governance model of this project?](#what-is-the-governance-model)
+This is a FOSS project like any other with the source code licensed under MIT and all the data licensed under CC0. It is currently housed as an incubator project under the Open Source Initiative. You can find the Charter of the organization [here](https://github.com/clearlydefined/clearlydefined/wiki/Charter).
+
+### [I’d like my organization to adopt this technology. What’s involved?](#technology-adoption)
+That’s great, we want organizations and foundations in the FOSS community to adopt this project and participate in this process. What “clearly defined” means to your organization may mean different things, so we’d like to talk to you directly about the specifics of adoption. You can reach out to us to talk more about it. 
+
+### [I’d like to participate in the data curation. How do I do that?](#data-curation)
+We’ve got a one-page description of what a data curator is and what they do that you can read over. In short, data curators are crucial to the success of this project since we know a lot of the harvested data will need to be curated to begin with. 
+
+### [I’d like to contribute code or work on the technology.](#code-contribution)
+Our GitHub organization is here: https://github.com/clearlydefined/. There are lots of ways to contribute code. Generally, the project is made up of a website, a crawler, the metadata service itself, and server-side work. Depending on your interest and experience, any of those components can be contributed to. We have individual repos on GitHub for each of those parts of the project. 
