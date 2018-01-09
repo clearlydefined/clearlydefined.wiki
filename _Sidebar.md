@@ -1,0 +1,13 @@
+#### [Home](https://github.com/clearlydefined/clearlydefined/wiki)
+#### [Charter](https://github.com/clearlydefined/clearlydefined/wiki/Charter)
+#### [Get Involved](https://github.com/clearlydefined/clearlydefined/wiki/Get-Involved)
+#### [FAQs](https://github.com/clearlydefined/clearlydefined/wiki/FAQs)
+##### [What is this project?](https://github.com/clearlydefined/clearlydefined/wiki/FAQs#what-is-this-project)
+
+##### [What is the governance model of this project?](https://github.com/clearlydefined/clearlydefined/wiki/FAQs#what-is-the-governance-model)
+
+##### [I’d like my organization to adopt this technology. What’s involved?](https://github.com/clearlydefined/clearlydefined/wiki/FAQs#technology-adoption)
+
+##### [I’d like to participate in the data curation. How do I do that?](https://github.com/clearlydefined/clearlydefined/wiki/FAQs#data-curation)
+
+##### [I’d like to contribute code or work on the technology.](https://github.com/clearlydefined/clearlydefined/wiki/FAQs#code-contribution)
