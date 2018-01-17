@@ -8,7 +8,7 @@ This is a FOSS project like any other with the source code licensed under MIT an
 That’s great, we want organizations and foundations in the FOSS community to adopt this project and participate in this process. What “clearly defined” means to your organization may mean different things, so we’d like to talk to you directly about the specifics of adoption. You can reach out to us to talk more about it. 
 
 ### [I’d like to participate in the data curation. How do I do that?](#data-curation)
-We’ve got a one-page description of what a data curator is and what they do that you can read over. In short, data curators are crucial to the success of this project since we know a lot of the harvested data will need to be curated to begin with. 
+We’ve got a [one-page description](https://github.com/clearlydefined/clearlydefined/wiki/Data-curator-job-description) of what a data curator is and what they do that you can read over. In short, data curators are crucial to the success of this project since we know a lot of the harvested data will need to be curated to begin with. 
 
 ### [I’d like to contribute code or work on the technology.](#code-contribution)
 Our GitHub organization is here: https://github.com/clearlydefined/. There are lots of ways to contribute code. Generally, the project is made up of a website, a crawler, the metadata service itself, and server-side work. Depending on your interest and experience, any of those components can be contributed to. We have individual repos on GitHub for each of those parts of the project. 
