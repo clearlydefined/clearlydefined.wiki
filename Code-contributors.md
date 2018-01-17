@@ -9,7 +9,9 @@ We're on a mission to help FOSS projects thrive by being, well, more clearly def
 * Automatically harvest data from projects
 * Crowd-source the curation that data
 * Feed the curation work back to the original projects
-* Your role is to drive the technology and infrastructure that supports the project. As a Developer, you will:
+* Your role is to drive the technology and infrastructure that supports the project. 
+
+As a Developer, you will:
 * Build domain knowledge in opensource licensing and security.
 * Show a real passion for detail.
 * Write code in JavaScript, Python, and lots of other tech that runs in the cloud on using Node, React, and more.
