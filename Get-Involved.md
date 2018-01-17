@@ -7,8 +7,12 @@ GitHub to take a look at the code we're working on.
 
 ## Adopt
 
-If you represent a project that is interested in getting involved in this initiative, we are also looking for project adopters. Project adoption will likely mean different things to different communities, so please contact us to discuss more about it. 
+If you represent an organization that is interested in getting involved in this initiative, we are also looking for project adopters. Project adoption will likely mean different things to different communities, so please contact us to discuss it. 
 
 ## Curate data
 
 If you represent an organization that is currently scanning code internally, you may have people who are serving the role of curator already. We'd like to see if those people would be interested in curating data that has been harvested by ClearlyDefined and still needs some manual curation. We've defined the role of a [data curator](https://github.com/clearlydefined/clearlydefined/wiki/Data-curator-job-description). We'd love people like this to join our community.
+
+## Consume 
+
+If you represent an organization that would be interested in consuming this data, please contact us to discuss this.
