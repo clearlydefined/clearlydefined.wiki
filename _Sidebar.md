@@ -11,3 +11,5 @@
 ##### [I’d like to participate in the data curation. How do I do that?](https://github.com/clearlydefined/clearlydefined/wiki/FAQs#data-curation)
 
 ##### [I’d like to contribute code or work on the technology.](https://github.com/clearlydefined/clearlydefined/wiki/FAQs#code-contribution)
+
+#### [Data curation job description](https://github.com/clearlydefined/clearlydefined/wiki/Data-curator-job-description)
