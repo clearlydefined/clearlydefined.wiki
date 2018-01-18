@@ -14,9 +14,9 @@
 
 * [I’d like to contribute code or work on the technology.](https://github.com/clearlydefined/clearlydefined/wiki/FAQs#code-contribution)
 
-#### [Data curation](https://github.com/clearlydefined/clearlydefined/wiki/Data-curator-job-description)
+#### [Data curator](https://github.com/clearlydefined/clearlydefined/wiki/Data-curator-job-description)
 
-#### [Code contribution](https://github.com/clearlydefined/clearlydefined/wiki/Code-contributors)
+#### [Code contributor](https://github.com/clearlydefined/clearlydefined/wiki/Code-contributors)
 
 #### [Project adopter](https://github.com/clearlydefined/clearlydefined/wiki/Project-adopter)
 
