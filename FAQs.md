@@ -1,5 +1,5 @@
 ### [What is this project?](#what-is-this-project)
-A FOSS project to crowdsource FOSS metadata so that ultimately FOSS can be consumed with confidence and ease to ultimately help make FOSS projects more successful. 
+A FOSS project to crowdsource FOSS metadata so FOSS can be consumed with confidence and ease to ultimately help make FOSS projects more successful. 
 
 ### [What is the governance model of this project?](#what-is-the-governance-model)
 This is a FOSS project like any other with the source code licensed under MIT and all the data licensed under CC0. It is currently housed as an incubator project under the Open Source Initiative. You can find the Charter of the organization [here](https://github.com/clearlydefined/clearlydefined/wiki/Charter). We adhere to the [Contributor Covenant Code of Conduct](https://github.com/clearlydefined/clearlydefined/blob/master/CODE_OF_CONDUCT.md).
