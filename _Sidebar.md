@@ -6,6 +6,8 @@
 
 * [What is the governance model of this project?](https://github.com/clearlydefined/clearlydefined/wiki/FAQs#what-is-the-governance-model)
 
+* [How is this different from other technologies?](https://github.com/clearlydefined/clearlydefined/wiki/FAQs#how-is-this-different)
+
 * [I’d like my organization to adopt this technology. What’s involved?](https://github.com/clearlydefined/clearlydefined/wiki/FAQs#technology-adoption)
 
 * [I’d like to participate in the data curation. How do I do that?](https://github.com/clearlydefined/clearlydefined/wiki/FAQs#data-curation)
