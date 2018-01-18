@@ -3,10 +3,9 @@
 ## Mission
 Help FOSS projects be more successful through clearly defined project data.
 ### Why?
-* 70% of GitHub projects do not have clear licensing. 
-* 40% of container images unknowingly contain vulnerable packages. 
+The FOSS licensing and security information landscape is vast and varied. Projects without clear metadata are harder to adopt and so get fewer contributions and lower engagement -- they enjoy less success. On the consumer side, enormous effort is required to discover, comply with licensing obligations, and track security issues. Even simple things like the location of the source for a component can be painful to find.
 
-These ambiguities mean that FOSS cannot be consumed with confidence. This affects the success of FOSS projects. A vicious cycle. 
+These ambiguities mean that FOSS cannot be consumed with confidence. This affects the success of FOSS projects. We want to break this vicious cycle. 
 
 ### What?
 Crowdsourcing the curation of licensing, security, accessibility data for FOSS projects. First clear licensing data. Later, clear security, accessibility data.
