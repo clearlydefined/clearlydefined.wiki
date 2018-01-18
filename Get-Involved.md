@@ -15,4 +15,4 @@ If you represent an organization that is currently scanning code internally, you
 
 ## Consume 
 
-If you represent an organization that would be interested in consuming this data, please contact us to discuss this.
+If you represent an organization that would be interested in consuming this data, we have gotten together some [information](https://github.com/clearlydefined/clearlydefined/wiki/Data-consumer) for you as well. We'd love to talk with you more about consuming this data, so if it's interesting to you, please contact us to discuss this.
