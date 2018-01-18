@@ -17,3 +17,5 @@
 #### [Code contribution](https://github.com/clearlydefined/clearlydefined/wiki/Code-contributors)
 
 #### [Project adopter](https://github.com/clearlydefined/clearlydefined/wiki/Project-adopter)
+
+### [Data consumer](https://github.com/clearlydefined/clearlydefined/wiki/Data-consumer)
