@@ -4,7 +4,7 @@ A FOSS project to crowdsource FOSS metadata so FOSS can be consumed with confide
 ### [What is the governance model of this project?](#what-is-the-governance-model)
 This is a FOSS project like any other with the source code licensed under MIT and all the data licensed under CC0. It is currently housed as an incubator project under the Open Source Initiative. You can find the Charter of the organization [here](https://github.com/clearlydefined/clearlydefined/wiki/Charter). We adhere to the [Contributor Covenant Code of Conduct](https://github.com/clearlydefined/clearlydefined/blob/master/CODE_OF_CONDUCT.md).
 
-#### [How is this different than other technologies like SPDX, OpenChain, etc.?](#how-is-this-different)
+### [How is this different than other technologies like SPDX, OpenChain, etc.?](#how-is-this-different)
 Other technologies like SPDX, OpenChain, Quarter Master, etc. are all complimentary to ClearlyDefined. This efforts are focused on things like formats, process, and other technologies, ClearlyDefined is interested in the data exclusively. We consider these all part of the same ecosystem but also distinct. 
 
 ### [I’d like my organization to adopt this technology. What’s involved?](#technology-adoption)
