@@ -7,7 +7,7 @@ GitHub to take a look at the code we're working on.
 
 ## Adopt
 
-If you represent an organization that is interested in getting involved in this initiative, we are also looking for project adopters. Project adoption will likely mean different things to different communities, so please contact us to discuss it. 
+If you represent an organization that is interested in getting involved in this initiative, we are also looking for [project adopters](https://github.com/clearlydefined/clearlydefined/wiki/Project-adopter). Please read over the document about project adoption. Project adoption will likely mean different things to different communities, so please contact us to discuss it. 
 
 ## Curate data
 
