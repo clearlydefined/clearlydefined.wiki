@@ -1,4 +1,4 @@
-Are you a data scientist, librarian, or just love finding and organizing data? Do you enjoy helping people and teams be more successful with their passions? Have you spent a bunch of time working on opensource projects at work or for fun? Do you know about opensource licenses and what they require when using opensource?
+Are you a data scientist, librarian, or just love finding and organizing data? Do you enjoy helping people and teams be more successful with their passions? Have you spent a bunch of time working on open source projects at work or for fun? Do you know about open source licenses and what they require when using open source?
 
 If so, you're a great fit for ClearlyDefined, a community of people gathering and curating data about opensource components. We’d love to hear more about your knowledge and interest, and see how you can make an impact on the whole industry.
 
