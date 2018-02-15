@@ -1,6 +1,7 @@
 There are relatively few concepts and verbs in ClearlyDefined. Here is a summary of the terms and their meanings:
 
 ### Aggregate
+Aggregating is the act of combining the (typically summarized) outputs of various tools. Aggregation typically follows a precedence order with curation having the highest precedence. The order of tool aggregation may evolve over time subject to community agreement.
 
 ### Component
 A discrete chunk of open source project output that can be harvested, curated or otherwise defined in ClearlyDefined. For example, an NPM package, GitHub repo, or source archive. Components are more of an input to the system than a element of the system. Users look at the ClearlyDefined definition for a component or request that a component be harvested. Components are identified by coordinates. 
