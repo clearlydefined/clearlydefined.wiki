@@ -23,4 +23,4 @@ As we look forward, there are going to be even more ways for you to engage. Whil
 
 You can always find us at clearlydefined.io, and on github.com/clearlydefined. You can also email us at clearlydefined@googlegroups.com. We’d love to hear how you want to contribute to ClearlyDefined!
 
-You can also read over our [FAQs](https://github.com/clearlydefined/clearlydefined/wiki/FAQs) and think about [Getting Involved](https://github.com/clearlydefined/clearlydefined/wiki/Get-Involved). 
+You can also read over our [FAQs](https://github.com/clearlydefined/clearlydefined/wiki/FAQs).
