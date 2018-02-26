@@ -2,6 +2,20 @@
 
 ## Mission
 Help FOSS projects be more successful through clearly defined project data.
+
+## Principles
+* Neutral – The project carries no affiliation or company driven focus
+* Open – The data, infrastructure, and processes are open to all
+* Factual – All data is factual. No interpretation or assessment is made
+* Upstream – Enable upstream projects as much as possible
+* Simple – Wherever possible the project will use the simple solution
+
+## Scope
+ClearlyDefined will pursue any data that makes FOSS projects easier to consume and thus more successful. Initially this work will focus on licensing data that form the core of understanding and meeting the legal obligations related to using FOSS. This includes:
+* License (declared and observed)
+* Copyright holders
+* Source location (including revision/commit)
+
 ### Why?
 The FOSS licensing and security information landscape is vast and varied. Projects without clear metadata are harder to adopt and so get fewer contributions and lower engagement -- they enjoy less success. On the consumer side, enormous effort is required to discover, comply with licensing obligations, and track security issues. Even simple things like the location of the source for a component can be painful to find.
 
@@ -11,11 +25,6 @@ These ambiguities mean that FOSS cannot be consumed with confidence. This affect
 Crowdsourcing the curation of licensing, security, accessibility data for FOSS projects. First clear licensing data. Later, clear security, accessibility data.
 ### How? 
 Harvesting data embedded in projects, curating the data in an open and collaborative process, contributing clearly defined project data back to the FOSS projects, and making the data freely and easily accessible. A virtuous cycle.
-### Scope
-ClearlyDefined will pursue any data that makes FOSS projects easier to consume and thus more successful. Initially this work will focus on licensing data that form the core of understanding and meeting the legal obligations related to using FOSS. This includes:
-* License (declared and observed)
-* Copyright holders
-* Source location (including revision/commit)
 
 ### Future efforts will focus on further topics such as:
 * Security – facilitating the reporting and tracking of vulnerabilities in projects
@@ -23,12 +32,6 @@ ClearlyDefined will pursue any data that makes FOSS projects easier to consume a
 * Project data – Governance model, principals, issue tracking, discussion forums, ...
 
 The ordering of this work and effort applied will depend entirely on the community and their interests.
-## Principles
-* Neutral – The project carries no affiliation or company driven focus
-* Open – The data, infrastructure, and processes are open to all
-* Factual – All data is factual. No interpretation or assessment is made
-* Upstream – Enable upstream projects as much as possible
-* Simple – Wherever possible the project will use the simple solution
 
 
 # ClearlyDefined, governed.
