@@ -12,7 +12,7 @@ Crowdsourcing the curation of licensing, security, accessibility data for FOSS p
 ### How? 
 Harvesting data embedded in projects, curating the data in an open and collaborative process, contributing clearly defined project data back to the FOSS projects, and making the data freely and easily accessible. A virtuous cycle.
 ### Scope
-ClearlyDefined will pursue any data that makes FOSS projects easier to consume and thus more successful. Initially this work will focus on licensing data that form the core of understanding and meeting the legal obligations related to using FOSS. This includes::
+ClearlyDefined will pursue any data that makes FOSS projects easier to consume and thus more successful. Initially this work will focus on licensing data that form the core of understanding and meeting the legal obligations related to using FOSS. This includes:
 * License (declared and observed)
 * Copyright holders
 * Source location (including revision/commit)
