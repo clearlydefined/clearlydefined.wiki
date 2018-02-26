@@ -1,6 +1,16 @@
 #### [Home](https://github.com/clearlydefined/clearlydefined/wiki)
 #### [Charter](https://github.com/clearlydefined/clearlydefined/wiki/Charter)
 #### [Get Involved](https://github.com/clearlydefined/clearlydefined/wiki/Get-Involved)
+#### Roles
+
+* [Data curator](https://github.com/clearlydefined/clearlydefined/wiki/Data-curator-job-description)
+
+* [Code contributor](https://github.com/clearlydefined/clearlydefined/wiki/Code-contributors)
+
+* [Project adopter](https://github.com/clearlydefined/clearlydefined/wiki/Project-adopter)
+
+* [Data consumer](https://github.com/clearlydefined/clearlydefined/wiki/Data-consumer)
+
 #### [FAQs](https://github.com/clearlydefined/clearlydefined/wiki/FAQs)
 * [What is this project?](https://github.com/clearlydefined/clearlydefined/wiki/FAQs#what-is-this-project)
 
@@ -13,13 +23,3 @@
 * [I’d like to participate in the data curation. How do I do that?](https://github.com/clearlydefined/clearlydefined/wiki/FAQs#data-curation)
 
 * [I’d like to contribute code or work on the technology.](https://github.com/clearlydefined/clearlydefined/wiki/FAQs#code-contribution)
-
-#### Roles
-
-* [Data curator](https://github.com/clearlydefined/clearlydefined/wiki/Data-curator-job-description)
-
-* [Code contributor](https://github.com/clearlydefined/clearlydefined/wiki/Code-contributors)
-
-* [Project adopter](https://github.com/clearlydefined/clearlydefined/wiki/Project-adopter)
-
-* [Data consumer](https://github.com/clearlydefined/clearlydefined/wiki/Data-consumer)
