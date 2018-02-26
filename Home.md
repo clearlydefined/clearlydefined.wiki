@@ -12,15 +12,7 @@ Large-scale FOSS consumers often struggle to fully gather basic things like the 
     
 To date, most people are paying vendors for tools incurring expenses to vet FOSS either through repetitive, duplicative efforts or through employing external services to do this task. ClearlyDefined seeks to help FOSS projects be more clear from the beginning. It provides a mechanism for harvesting available data using tools like ScanCode, Fossology, and others, at scale and facilitates crowd-sourcing the curation of that information when ambiguities or gaps arise in the metadata. The ultimate goal of harvesting and curation is to contribute any new-found clarity (e.g, new licenses found) to the upstream projects so they can include that info in their next release -- thus becoming more clearly defined. Everyone wins.
 
-You might be able to participate in this effort in several different ways. Here are the things we are currently thinking about:
-
-* Code/infrastructure: Running harvesters requires some code and infrastructure. There's a backend service that does the work and surfaces the data in an API, facilities for curating (via GitHub pull requests), and a website that gives users access. This all runs on hardware somewhere and is managed/driving by a set of people.
-
-* Curators: If you are a large FOSS consumer, you may have people who currently spend time gathering this info for the FOSS you use. ClearlyDefined gives those folks a venue for doing that work in an open and collaborative way. We intend to openly share practices and results. Given the factual nature of the data at hand, there is relatively little opinion or risk involved. Curators are also involved in driving discoveries upstream and engaging with project teams.
-
-* Data: Assuming you have been doing this work already, you have spent countless hours gathering the relevant data for components you're using. You can contribute that data directly to the project as seed curations/hints.
-
-* Adopters: If you see value in other FOSS projects being clearly defined, you can drive your projects to be clearly defined themselves. This means developing or adopting a recognizable set of conventions for expressing the relevant data. ClearlyDefined is not prescriptive, we just need a tool that can harvest whatever structure you use.
+You might be able to participate in this effort in [several different ways](https://github.com/clearlydefined/clearlydefined/wiki/Get-Involved). 
 
 Don’t want to do any of the above? You can also:
 
