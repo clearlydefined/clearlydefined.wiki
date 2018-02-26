@@ -3,7 +3,7 @@
 #### [Get Involved](https://github.com/clearlydefined/clearlydefined/wiki/Get-Involved)
 #### Roles
 
-* [Data curator](https://github.com/clearlydefined/clearlydefined/wiki/Data-curator-job-description)
+* [Curator](https://github.com/clearlydefined/clearlydefined/wiki/Data-curator-job-description)
 
 * [Code contributor](https://github.com/clearlydefined/clearlydefined/wiki/Code-contributors)
 
