@@ -14,10 +14,12 @@
 
 * [I’d like to contribute code or work on the technology.](https://github.com/clearlydefined/clearlydefined/wiki/FAQs#code-contribution)
 
-#### [Data curator](https://github.com/clearlydefined/clearlydefined/wiki/Data-curator-job-description)
+#### Roles
 
-#### [Code contributor](https://github.com/clearlydefined/clearlydefined/wiki/Code-contributors)
+* [Data curator](https://github.com/clearlydefined/clearlydefined/wiki/Data-curator-job-description)
 
-#### [Project adopter](https://github.com/clearlydefined/clearlydefined/wiki/Project-adopter)
+* [Code contributor](https://github.com/clearlydefined/clearlydefined/wiki/Code-contributors)
 
-### [Data consumer](https://github.com/clearlydefined/clearlydefined/wiki/Data-consumer)
+* [Project adopter](https://github.com/clearlydefined/clearlydefined/wiki/Project-adopter)
+
+* [Data consumer](https://github.com/clearlydefined/clearlydefined/wiki/Data-consumer)
