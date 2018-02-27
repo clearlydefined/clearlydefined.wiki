@@ -14,6 +14,6 @@ We are currently focused on license, source code location, and copyright holders
 
 You can participate in the Clearly Defined effort in [several different ways](https://github.com/clearlydefined/clearlydefined/wiki/Get-Involved). 
 
-You can find us at [clearlydefined.io](clearlydefined.io), and on [github.com/clearlydefined](github.com/clearlydefined). You can also email us at clearlydefined@googlegroups.com. We’d love to hear how you want to contribute to ClearlyDefined!
+You can find us at [clearlydefined.io](https://clearlydefined.io), and on [https://github.com/clearlydefined/](github.com/clearlydefined). You can also email us at clearlydefined@googlegroups.com. We’d love to hear how you want to contribute to ClearlyDefined!
 
 You can also read over our [FAQs](https://github.com/clearlydefined/clearlydefined/wiki/FAQs).
