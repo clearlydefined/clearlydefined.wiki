@@ -1,4 +1,4 @@
-#### [So, What's Clearly Defined?](https://github.com/clearlydefined/clearlydefined/wiki)
+#### [Home](https://github.com/clearlydefined/clearlydefined/wiki)
 #### [Charter](https://github.com/clearlydefined/clearlydefined/wiki/Charter)
 #### [Get Involved](https://github.com/clearlydefined/clearlydefined/wiki/Get-Involved)
 #### Roles
