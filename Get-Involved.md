@@ -14,7 +14,7 @@ GitHub to take a look at the code we're working on.
 As a consumer of FOSS you may have already run internal curations and figured a bunch of this out. You could donate your findings to the ClearlyDefined effort.
 
 ## Compute
-Got cores? Run some harvester Docker images.
+Got cores? You could help by donating compute to run some harvester Docker images.
 
 ## Donate
 Donate to ClearlyDefined@OSI and support the above work.
