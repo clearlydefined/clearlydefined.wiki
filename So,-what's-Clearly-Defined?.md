@@ -10,15 +10,10 @@ Large-scale FOSS consumers often struggle to fully gather basic things like the 
     
 To date, most people are paying vendors for tools incurring expenses to vet FOSS either through repetitive, duplicative efforts or through employing external services to do this task. ClearlyDefined seeks to help FOSS projects be more clear from the beginning. It provides a mechanism for harvesting available data using tools like ScanCode, Fossology, and others, at scale and facilitates crowd-sourcing the curation of that information when ambiguities or gaps arise in the metadata. The ultimate goal of harvesting and curation is to contribute any new-found clarity (e.g, new licenses found) to the upstream projects so they can include that info in their next release -- thus becoming more clearly defined. Everyone wins.
 
-You might be able to participate in this effort in [several different ways](https://github.com/clearlydefined/clearlydefined/wiki/Get-Involved). 
+We are currently focused on license, source code location, and copyright holders, but going forward, we see security, accessibility, and internationalization all being important parts of the ClearlyDefined ecosystem. If you are excited about these things, we encourage you to reach out and get engaged to help us drive those conversations.
 
-Don’t want to do any of the above? You can also:
+You can participate in the Clearly Defined effort in [several different ways](https://github.com/clearlydefined/clearlydefined/wiki/Get-Involved). 
 
-* Compute: Got cores? Run some harvester Docker images.
-* Donate: Donate to ClearlyDefined at the Open Source Initiative and support the above work.
-
-As we look forward, there are going to be even more ways for you to engage. While we are just focused on license, source code location, and copyright holders for now, we see security, accessibility, and internationalization all being important parts of the ClearlyDefined ecosystem. If you are excited about these things, we encourage you to reach out and get engaged to help us drive that conversation.
-
-You can always find us at [clearlydefined.io](clearlydefined.io), and on [github.com/clearlydefined](github.com/clearlydefined). You can also email us at clearlydefined@googlegroups.com. We’d love to hear how you want to contribute to ClearlyDefined!
+You can find us at [clearlydefined.io](clearlydefined.io), and on [github.com/clearlydefined](github.com/clearlydefined). You can also email us at clearlydefined@googlegroups.com. We’d love to hear how you want to contribute to ClearlyDefined!
 
 You can also read over our [FAQs](https://github.com/clearlydefined/clearlydefined/wiki/FAQs).
