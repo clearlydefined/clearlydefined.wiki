@@ -15,3 +15,9 @@ We’ve got a [one-page description](https://github.com/clearlydefined/clearlyde
 
 ### [I’d like to contribute code or work on the technology.](#code-contribution)
 Our GitHub organization is here: https://github.com/clearlydefined/. There are lots of ways to contribute code, so we have a [one-page description](https://github.com/clearlydefined/clearlydefined/wiki/Code-contributors) for you on this as well. Generally, the project is made up of a website, a crawler, the metadata service itself, and server-side work. Depending on your interest and experience, any of those components can be contributed to. We have individual repos on GitHub for each of those parts of the project. 
+
+### [What does it take for a FOSS project to be ClearlyDescribed?](#clearly-described)
+Your FOSS project is considered ClearlyDescribed if it has a name and a source code location.
+
+### [What does it take for a FOSS project to be ClearlyLicensed?](#clearly-licensed)
+Your FOSS project is considered ClearlyLicensed if it has a license declared. This could be made available through a LICENSE file.
