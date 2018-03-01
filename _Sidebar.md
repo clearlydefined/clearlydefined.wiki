@@ -5,7 +5,7 @@
 
 * [Data Curator](https://github.com/clearlydefined/clearlydefined/wiki/Data-curator-job-description)
 
-* [Code contributor](https://github.com/clearlydefined/clearlydefined/wiki/Code-contributors)
+* [Code contributor](https://github.com/clearlydefined/clearlydefined/wiki/Code-contributor)
 
 * [Project adopter](https://github.com/clearlydefined/clearlydefined/wiki/Project-adopter)
 
