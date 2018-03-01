@@ -10,7 +10,7 @@ At ClearlyDefined, we are on a mission to help FOSS projects thrive by being, we
 * Crowd-source the curation that data
 * Feed the curation work back to the original projects
 
-We are building a clearinghouse of data about Open Source projects so that consumers of those projects will be able to use FOSS projects with confidence. By adopting ClearlyDefined, you can help build your project’s success while also helping us build our understanding of the FOSS ecosystem by.
+We are building a clearinghouse of data about Open Source projects so that consumers of those FOSS projects will be able to use them with confidence. By adopting ClearlyDefined, you can help build your project’s success while also helping us build our understanding of the FOSS ecosystem by.
 
 By becoming a Project Adopter, you are agreeing to:
 
