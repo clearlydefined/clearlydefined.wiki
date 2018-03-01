@@ -18,4 +18,4 @@ By becoming a Project Adopter, you are agreeing to:
 * Have your project metadata in a format that is easily digestible by tools for discovering metadata (ScanCode, Fossology).
 * Accept curations of data from the community of curators familiar with this subject area. These curations will aim to disambiguate your project's metadata.
 
-ClearlyDefined is a diverse and inclusive community technical experts who are passionate about quality open source. If you or a colleague or your organization is interested in learning more, check out [https://github.com/clearlydefined](https://github.com/clearlydefined) for information.
+ClearlyDefined is a diverse and inclusive community technical experts who are passionate about quality Open Source. If you or a colleague or your organization is interested in learning more, check out [https://github.com/clearlydefined](https://github.com/clearlydefined) for information.
