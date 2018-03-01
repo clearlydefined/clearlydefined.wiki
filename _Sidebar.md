@@ -23,3 +23,7 @@
 * [I’d like to participate in the data curation. How do I do that?](https://github.com/clearlydefined/clearlydefined/wiki/FAQs#data-curation)
 
 * [I’d like to contribute code or work on the technology.](https://github.com/clearlydefined/clearlydefined/wiki/FAQs#code-contribution)
+
+* [What does it take for a FOSS project to be ClearlyDescribed?](https://github.com/clearlydefined/clearlydefined/wiki/FAQs#clearly-described)
+
+* [What does it take for a FOSS project to be ClearlyLicensed?](https://github.com/clearlydefined/clearlydefined/wiki/FAQs#clearly-licensed)
