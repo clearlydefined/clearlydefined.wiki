@@ -1,5 +1,6 @@
 Are you a data scientist, librarian, or just love finding and organizing data? Do you enjoy helping people and teams be more successful with their passions? Have you spent a bunch of time working on open source projects at work or for fun? Do you know about open source licenses and what they require when using open source?
-If so, you're a great fit for ClearlyDefined, a community of people gathering and curating data about opensource components. We’d love to hear more about your knowledge and interest, and see how you can make an impact on the whole industry.
+If so, you're a great fit for ClearlyDefined, a community of people gathering and curating data about open source components. We’d love to hear more about your knowledge and interest, and see how you can make an impact on the whole industry.
+
 We're on a mission to help FOSS projects thrive by being, well, more clearly defined. Lack of clarity around licenses and security vulnerabilities reduces engagement -- that means fewer users, fewer contributors and a smaller community. This is a community-wide challenge and we're taking a community-wide approach.
 
 * Raise awareness within FOSS project teams
