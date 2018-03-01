@@ -10,6 +10,6 @@ At ClearlyDefined, we're on a mission to help FOSS projects thrive by being, wel
 * Crowd-source the curation that data
 * Feed the curation work back to the original projects
 
-We are building a clearing house of FOSS metadata and we’d like you to consider consuming that data. If you are using FOSS code now, it may be the case that you are already doing some of your own scanning and discovering of license metadata for yourself. ClearlyDefined can provide some of the data you need so you don’t have to do all this work on your own anymore. Even better, the data is curated by a broad community. As a consumer you get API access to harvested and curated data about a range of components.
+We are building a clearing house of FOSS metadata and we’d like you to consider consuming that data. If you are using FOSS code now, it may be the case that you are already doing some of your own scanning and discovering of license metadata for yourself. ClearlyDefined can provide some of the data you need so you don’t have to do all this work on your own anymore. Even better, the data is curated by a broad community. As a consumer you get API access to harvested and curated data on a range of FOSS projects.
 
 ClearlyDefined is a diverse and inclusive community technical experts who are passionate about quality open source. If you or a colleague or your organization is interested in learning more, check out [https://github.com/clearlydefined](https://github.com/clearlydefined) for information.
