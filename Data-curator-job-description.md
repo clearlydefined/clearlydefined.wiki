@@ -12,15 +12,16 @@ We're on a mission to help FOSS projects thrive by being, well, more clearly def
 
 Your role is to drive this hands-on, collaborative process. As a Curator, you will:
 
-* Build domain knowledge in open source licensing and security vulnerabilities.
-* Show a real passion for detail.
-* Identify issues in the data and create resolutions.
-* Develop expertise in running the tools used to detect and analyze components.
-* Work with upstream teams to incorporate the curated data into their projects.
-* Work with a wide variety of people across many communities.
-* Work on many things at once
-* Gain the undying gratitude of open source producers and consumers
+* Build domain knowledge in Open source licensing and security vulnerabilities.
+* Show a real passion for detail
+* Identify issues in the data and create resolutions
+* Develop expertise in running analysis tools used to detect and analyze components
+* Work with upstream teams to incorporate the curated data into their projects
+* Work with a wide variety of people across many communities
+* Work on multiple curations in parallel
+* Gain the undying gratitude of Open Source producers, consumers and the community
 * Be fully transparent in all your work
+
 ClearlyDefined is a diverse and inclusive community technical experts who are passionate about quality open source. 
 
 If you or a colleague are interested in this role, check out https://github.com/clearlydefined for more information.
