@@ -8,7 +8,7 @@ We're on a mission to help FOSS projects thrive by being, well, more clearly def
 * Make it easy to identify and supply missing information
 * Automatically harvest data from projects
 * Crowd-source the curation that data
-* Feed the curation work back to the original projects
+* Feed the curation work back to the FOSS projects
 
 Your role is to drive this hands-on, collaborative process. As a Curator, you will:
 
